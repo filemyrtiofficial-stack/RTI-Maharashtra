@@ -215,6 +215,20 @@ const departmentToPDFMap: PDFMapping = {
   'RTI Maharashtra Urban Development Department': 'RTI_Maharashtra_Urban_Development_Department.pdf',
   'RTI Maharashtra Water Resources Department': 'RTI_Maharashtra_Water_Resources_Department.pdf',
   'RTI Maharashtra Women & Child Development Department': 'RTI_Maharashtra_Women_&_Child_Development_Department.pdf',
+  'RTI Maharashtra Food, Civil Supplies & Consumer Protection Department': 'RTI_Maharashtra_Food,_Civil_Supplies_and_Consumer_Protection_Department.pdf',
+  'RTI Maharashtra Fisheries Department': 'RTI_Maharashtra_Fisheries_Department.pdf',
+  'RTI Maharashtra Co-operation Department': 'RTI_Maharashtra_Co-operation_Department.pdf',
+  'RTI Maharashtra Minority Development Department': 'RTI_Maharashtra_Minority_Development_Department.pdf',
+  'RTI Maharashtra Skill Development, Employment & Entrepreneurship Department': 'RTI_Maharashtra_Skill_Development,_Employment_and_Entrepreneurship_Department.pdf',
+  'RTI Maharashtra Statistics Department': 'RTI_Maharashtra_Statistics_Department.pdf',
+  'RTI Maharashtra Parliamentary Affairs Department': 'RTI_Maharashtra_Parliamentary_Affairs_Department.pdf',
+  'RTI Maharashtra General Administration (Services) Department': 'RTI_Maharashtra_General_Administration_(Services)_Department.pdf',
+  'RTI Maharashtra Disaster Management Department': 'RTI_Maharashtra_Disaster_Management_Department.pdf',
+  'RTI Maharashtra Relief & Rehabilitation Department': 'RTI_Maharashtra_Relief_and_Rehabilitation_Department.pdf',
+  'RTI Maharashtra Housing Department': 'RTI_Maharashtra_Housing_Department.pdf',
+  'RTI Maharashtra Marathi Language Department': 'RTI_Maharashtra_Marathi_Language_Department.pdf',
+  'RTI Maharashtra Law & Judiciary (Legal Affairs) Department': 'RTI_Maharashtra_Law_and_Judiciary_(Legal_Affairs)_Department.pdf',
+  'RTI Maharashtra School Education Department': 'RTI_Maharashtra_School_Education_Department.pdf',
 };
 
 /**

@@ -1,4 +1,4 @@
-﻿import React, { useState, useCallback } from 'react';
+import React, { useState, useCallback } from 'react';
 import { jammuAndKashmirDepartments } from '../../data/rajasthanDepartments';
 import { AnimatedSection } from '../common/AnimatedSection';
 import { PDFDownloadModal } from '../common/PDFDownloadModal';
@@ -27,7 +27,7 @@ export const RajasthanEnhancedDepartments: React.FC = () => {
           <AnimatedSection animation="fadeIn" delay={200}>
             <div className="text-center mb-6">
               <h2 className="text-2xl md:text-3xl font-serif font-semibold text-gray-900 tracking-wide mb-4">
-                RTI Templates for Maharashtra Departments
+                RTI Templates for Uttar Pradesh Departments
               </h2>
               <p className="text-sm md:text-base font-normal text-gray-600 max-w-2xl mx-auto leading-relaxed">
                 File RTI applications for all Maharashtra Government departments and public authorities
